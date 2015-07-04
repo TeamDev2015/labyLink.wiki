@@ -9,5 +9,5 @@ http://mergedoc.osdn.jp/
 http://www.javadrive.jp/android/install/index1.html#section1  
  ○ADT Plginの導入  
 http://www.javadrive.jp/android/adt/index1.html
- ○Eclipseで開発したAndroidアプリを実機でテストする方法
+ ○Eclipseで開発したAndroidアプリを実機でテストする方法  
 http://techacademy.jp/magazine/2433
