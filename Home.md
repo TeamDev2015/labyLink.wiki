@@ -2,3 +2,6 @@
 
 ・Eclipse4.5 Mars  
 ・java7系
+
+・Android環境構築(ADT Plginの導入)
+　http://www.javadrive.jp/android/adt/index1.html
