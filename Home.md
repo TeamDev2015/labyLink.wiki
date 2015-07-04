@@ -14,4 +14,6 @@ http://techacademy.jp/magazine/2433
 
 ※Eclipse　→ Android Studioに変更
 
-* Android環境構築（Android Studio編）
+* Android環境構築（Android Studio編）  
+ ○Android Stadioのインストール  
+http://thinkit.co.jp/story/2015/02/26/5646/page/0/2
