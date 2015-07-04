@@ -4,7 +4,7 @@
 http://mergedoc.osdn.jp/
 * java7系
 
-* Android環境構築  
+* Android環境構築（Eclipse編）  
  ○AndroidSDKの導入  
 http://www.javadrive.jp/android/install/index1.html#section1  
  ○ADT Plginの導入  
