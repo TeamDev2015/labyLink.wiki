@@ -1,7 +1,7 @@
 開発環境
 
-・Eclipse4.5 Mars  
-・java7系
+* Eclipse4.5
+* java7系
 
-・Android環境構築(ADT Plginの導入)
+* Android環境構築(ADT Plginの導入)
 　http://www.javadrive.jp/android/adt/index1.html
